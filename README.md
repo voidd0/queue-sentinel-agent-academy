@@ -1,5 +1,9 @@
 # Queue Sentinel
 
+> **Archived.** This repository is a prototype we started for Microsoft Agent Academy (Special Ops track) in May 2026; it was never submitted. The live demo links below no longer work, and the code is not maintained. It stays public as a record of what we built.
+>
+> What we work on now: data scrapers on the Apify Store ([voiddo.com/scrapers](https://voiddo.com/scrapers/?src=gh)), data to order ([voiddo.com/data](https://voiddo.com/data/?src=gh)) and small command line tools ([voiddo.com/packages](https://voiddo.com/packages/?src=gh)).
+
 `Queue Sentinel` is the first local-first slice for the Agent Academy `Special Ops` lane.
 
 It turns current vøiddo ops evidence into a deterministic triage packet:
